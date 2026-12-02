@@ -1,13 +1,6 @@
 {
-  "posodobljeno": "30. 11. 2026 ob 7:45",
+  "posodobljeno": "2. 12. 2026 ob 10:15",
   "tecaji": {
-    "IDA 26 17 | Ig | 2., 3. december 2026": {
-      "oznaka": "IDA 26 17",
-      "lokacija": "Ig",
-      "termin": "2., 3. december 2026",
-      "mesta": 1,
-      "opomba": ""
-    },
     "IDA P 26 16 | Pekre | 3., 4., 5. december 2026": {
       "oznaka": "IDA P 26 16",
       "lokacija": "Pekre",
@@ -33,13 +26,20 @@
       "oznaka": "IDA 26 21",
       "lokacija": "Ig",
       "termin": "10., 11. december 2026",
-      "mesta": 2,
+      "mesta": 4,
       "opomba": ""
     },
     "IDA P 26 17 | Pekre | 10., 11., 12. december 2026": {
       "oznaka": "IDA P 26 17",
       "lokacija": "Pekre",
       "termin": "10., 11., 12. december 2026",
+      "mesta": 2,
+      "opomba": ""
+    },
+    "IDA 26 22 | Ig | 11., 12. december 2026": {
+      "oznaka": "IDA 26 22",
+      "lokacija": "Ig",
+      "termin": "11., 12. december 2026",
       "mesta": 1,
       "opomba": ""
     },
