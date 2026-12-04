@@ -1,6 +1,20 @@
 {
-  "posodobljeno": "3. 12. 2026 ob 10:15",
+  "posodobljeno": "4. 12. 2026 ob 12:30",
   "tecaji": {
+    "IDA P 26 17 | Pekre | 10., 11., 12. december 2026": {
+      "oznaka": "IDA P 26 17",
+      "lokacija": "Pekre",
+      "termin": "10., 11., 12. december 2026",
+      "mesta": 1,
+      "opomba": ""
+    },
+    "izpit GČ - teoretični del | PGD Grosuplje | 15. december 2026": {
+      "oznaka": "izpit GČ - teoretični del",
+      "lokacija": "PGD Grosuplje",
+      "termin": "15. december 2026",
+      "mesta": 2,
+      "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 6. 12. 2026"
+    },
     "izpit OG - teoretični in praktični del | PGD Gorenji Logatec | 19. december 2026": {
       "oznaka": "izpit OG - teoretični in praktični del",
       "lokacija": "PGD Gorenji Logatec",
@@ -14,6 +28,13 @@
       "termin": "20. december 2026",
       "mesta": 3,
       "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 9. 12. 2026"
+    },
+    "izpit GČ - praktični del | Ig | 30. januar 2027": {
+      "oznaka": "izpit GČ - praktični del",
+      "lokacija": "Ig",
+      "termin": "30. januar 2027",
+      "mesta": 2,
+      "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 25. 1. 2027"
     }
   }
 }
