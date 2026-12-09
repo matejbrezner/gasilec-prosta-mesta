@@ -1,10 +1,17 @@
 {
-  "posodobljeno": "7. 12. 2026 ob 14:00",
+  "posodobljeno": "9. 12. 2026 ob 15:00",
   "tecaji": {
     "IDA P 26 17 | Pekre | 10., 11., 12. december 2026": {
       "oznaka": "IDA P 26 17",
       "lokacija": "Pekre",
       "termin": "10., 11., 12. december 2026",
+      "mesta": 2,
+      "opomba": ""
+    },
+    "IDA 26 21 | Ig | 10., 11. december 2026": {
+      "oznaka": "IDA 26 21",
+      "lokacija": "Ig",
+      "termin": "10., 11. december 2026",
       "mesta": 1,
       "opomba": ""
     },
