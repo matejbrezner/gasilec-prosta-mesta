@@ -1,48 +1,6 @@
 {
-  "posodobljeno": "9. 12. 2026 ob 15:00",
+  "posodobljeno": "10. 12. 2026 ob 7:40",
   "tecaji": {
-    "IDA P 26 17 | Pekre | 10., 11., 12. december 2026": {
-      "oznaka": "IDA P 26 17",
-      "lokacija": "Pekre",
-      "termin": "10., 11., 12. december 2026",
-      "mesta": 2,
-      "opomba": ""
-    },
-    "IDA 26 21 | Ig | 10., 11. december 2026": {
-      "oznaka": "IDA 26 21",
-      "lokacija": "Ig",
-      "termin": "10., 11. december 2026",
-      "mesta": 1,
-      "opomba": ""
-    },
-    "izpit OG - teoretični in praktični del | PGD Gorenji Logatec | 19. december 2026": {
-      "oznaka": "izpit OG - teoretični in praktični del",
-      "lokacija": "PGD Gorenji Logatec",
-      "termin": "19. december 2026",
-      "mesta": 14,
-      "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 9. 12. 2026"
-    },
-    "izpit VG - teoretični in praktični del | PGD Velike Poljane | 19. december 2026": {
-      "oznaka": "izpit VG - teoretični in praktični del",
-      "lokacija": "PGD Velike Poljane",
-      "termin": "19. december 2026",
-      "mesta": 8,
-      "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 9. 12. 2026"
-    },
-    "izpit VG - teoretični in praktični del | PGD Križevci v Prekmurju | 20. december 2026": {
-      "oznaka": "izpit VG - teoretični in praktični del",
-      "lokacija": "PGD Križevci v Prekmurju",
-      "termin": "20. december 2026",
-      "mesta": 3,
-      "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 9. 12. 2026"
-    },
-    "izpit VG - teoretični in praktični del | PGD Ponikve | 20. december 2026": {
-      "oznaka": "izpit VG - teoretični in praktični del",
-      "lokacija": "PGD Ponikve",
-      "termin": "20. december 2026",
-      "mesta": 4,
-      "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 9. 12. 2026"
-    },
     "izpit GČ - praktični del | Ig | 30. januar 2027": {
       "oznaka": "izpit GČ - praktični del",
       "lokacija": "Ig",
