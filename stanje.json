@@ -1,17 +1,10 @@
 {
-  "posodobljeno": "23. 12. 2026 ob 07:15",
+  "posodobljeno": "24. 12. 2026 ob 12:30",
   "tecaji": {
     "IDA 27 01 | Ig | 7., 8. januar 2027": {
       "oznaka": "IDA 27 01",
       "lokacija": "Ig",
       "termin": "7., 8. januar 2027",
-      "mesta": 1,
-      "opomba": ""
-    },
-    "IDA 27 02 | Ig | 8., 9. januar 2027": {
-      "oznaka": "IDA 27 02",
-      "lokacija": "Ig",
-      "termin": "8., 9. januar 2027",
       "mesta": 2,
       "opomba": ""
     },
@@ -19,11 +12,11 @@
       "oznaka": "VČL 27 01",
       "lokacija": "Sežana",
       "termin": "8., 9., 16. januar 2027",
-      "mesta": 9,
+      "mesta": 8,
       "opomba": ""
     },
-    "izpit OG - praktični in teoretični del | GZ Krško | 9. januar 2027": {
-      "oznaka": "izpit OG - praktični in teoretični del",
+    "Zaključni izpit OG - praktični in teoretični del | GZ Krško | 9. januar 2027": {
+      "oznaka": "Zaključni izpit OG - praktični in teoretični del",
       "lokacija": "GZ Krško",
       "termin": "9. januar 2027",
       "mesta": 12,
@@ -50,13 +43,6 @@
       "mesta": 30,
       "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 6. 1. 2027"
     },
-    "IDA P 27 02 | Pekre | 21., 22., 23. januar 2027": {
-      "oznaka": "IDA P 27 02",
-      "lokacija": "Pekre",
-      "termin": "21., 22., 23. januar 2027",
-      "mesta": 1,
-      "opomba": ""
-    },
     "IDA P 27 03 | Pekre | 28., 29., 30. januar 2027": {
       "oznaka": "IDA P 27 03",
       "lokacija": "Pekre",
@@ -64,15 +50,15 @@
       "mesta": 1,
       "opomba": ""
     },
-    "IDA 27 07 | Ig | 28., 29. januar 2027": {
-      "oznaka": "IDA 27 07",
+    "IDA 27 08 | Ig | 29., 30. januar 2027": {
+      "oznaka": "IDA 27 08",
       "lokacija": "Ig",
-      "termin": "28., 29. januar 2027",
+      "termin": "29., 30. januar 2027",
       "mesta": 1,
       "opomba": ""
     },
-    "izpit GČ - praktični del | Ig | 30. januar 2027": {
-      "oznaka": "izpit GČ - praktični del",
+    "Zaključni izpit GČ - praktični del | Ig | 30. januar 2027": {
+      "oznaka": "Zaključni izpit GČ - praktični del",
       "lokacija": "Ig",
       "termin": "30. januar 2027",
       "mesta": 2,
