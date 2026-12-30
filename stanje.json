@@ -1,5 +1,5 @@
 {
-  "posodobljeno": "29. 12. 2026 ob 13:00",
+  "posodobljeno": "30. 12. 2026 ob 9:50",
   "tecaji": {
     "IDA 27 01 | Ig | 7., 8. januar 2027": {
       "oznaka": "IDA 27 01",
@@ -19,7 +19,7 @@
       "oznaka": "VČL 27 01",
       "lokacija": "Sežana",
       "termin": "8., 9., 16. januar 2027",
-      "mesta": 9,
+      "mesta": 10,
       "opomba": ""
     },
     "IDA P 27 01 | Pekre | 14., 15., 16. januar 2027": {
@@ -36,26 +36,26 @@
       "mesta": 2,
       "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 11. 1. 2027"
     },
-    "IDA P 27 02 | Pekre | 21., 22., 23. januar 2027": {
-      "oznaka": "IDA P 27 02",
-      "lokacija": "Pekre",
-      "termin": "21., 22., 23. januar 2027",
-      "mesta": 1,
-      "opomba": ""
-    },
-    "RVGUO OBN 27 01 | Ig | 24. januar 2027": {
-      "oznaka": "RVGUO OBN 27 01",
-      "lokacija": "Ig",
-      "termin": "24. januar 2027",
-      "mesta": 6,
-      "opomba": ""
-    },
     "Zaključni izpit GČ - praktični del | Ig | 30. januar 2027": {
       "oznaka": "Zaključni izpit GČ - praktični del",
       "lokacija": "Ig",
       "termin": "30. januar 2027",
       "mesta": 2,
       "opomba": "prijavo posredujte na izobrazevanje@gasilec.net, najkasneje do 25. 1. 2027"
+    },
+    "IDA 27 12 | Ig | 12., 13. februar 2027": {
+      "oznaka": "IDA 27 12",
+      "lokacija": "Ig",
+      "termin": "12., 13. februar 2027",
+      "mesta": 1,
+      "opomba": ""
+    },
+    "RVGUO OBN 27 01 | Ig | 24. februar 2027": {
+      "oznaka": "RVGUO OBN 27 01",
+      "lokacija": "Ig",
+      "termin": "24. februar 2027",
+      "mesta": 6,
+      "opomba": ""
     },
     "DUGI 27 01 | Ig | 6. marec 2027": {
       "oznaka": "DUGI 27 01",
@@ -68,7 +68,7 @@
       "oznaka": "IDA OBN 27 03",
       "lokacija": "Ig",
       "termin": "7. maj 2027",
-      "mesta": 7,
+      "mesta": 5,
       "opomba": ""
     }
   }
